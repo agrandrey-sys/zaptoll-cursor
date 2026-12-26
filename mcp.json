@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "zaptoll": {
+      "type": "http",
+      "url": "https://zaptoll.com/mcp/lite",
+      "headers": {
+        "Authorization": "Bearer ${ZAPTOLL_API_KEY}"
+      }
+    }
+  }
+}

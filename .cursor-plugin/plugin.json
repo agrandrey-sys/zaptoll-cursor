@@ -1,0 +1,31 @@
+{
+  "name": "zaptoll",
+  "displayName": "ZapToll",
+  "version": "1.0.0",
+  "description": "Live data for your agent from one connection: web search and page reading, stock and crypto prices, SEC filings, US property and flood risk, and 300+ tools in all. Installing is free. Runs use your own ZapToll credits, mostly $0.002 to $0.05 each, and failed or empty results are free.",
+  "author": {
+    "name": "Northwest Enterprises Inc.",
+    "email": "support@zaptoll.com"
+  },
+  "publisher": "Northwest Enterprises Inc.",
+  "homepage": "https://zaptoll.com",
+  "repository": "https://github.com/agrandrey-sys/zaptoll-cursor",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "category": "integrations",
+  "keywords": ["zaptoll", "live data", "web search", "stock prices", "crypto prices", "sec filings", "real estate", "flood zone", "pay per call", "mcp"],
+  "tags": ["data", "web", "finance", "real-estate", "mcp"],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "ZAPTOLL_API_KEY": {
+        "type": "string",
+        "title": "ZapToll API key",
+        "description": "Your key, starting with zt_live_. Get one free at https://zaptoll.com with Get key. No card needed."
+      }
+    },
+    "required": ["ZAPTOLL_API_KEY"]
+  },
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
